@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Personal Budget Tracker</h1>
+</header>
+<main>
+    <!-- Overview Section -->
+    <section class="overview">
+        <div class="box income">
+            <h3>Total Income</h3>
+            <p id="totalIncome">£0.00</p>
+        </div>
+        <div class="box expenses">
+            <h3>Total Expenses</h3>
+            <p id="totalExpenses">£0.00</p>
+        </div>
+        <div class="box balance">
+            <h3>Balance</h3>
+            <p id="balance">£0.00</p>
+        </div>
+    </section>
+    <!-- Data Entry and Visualization Section -->
+    <section class="data">
+        <div class="form">
+            <h3>Add New Transaction</h3>
+            <form id="budget" onsubmit="return false;">
+                <input type="text" id="description" placeholder="Add description" required>
+                <input type="number" id="amount" placeholder="Add amount (£)" required>
+                <select id="type">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+                <select id="category">
+                    <option value="food">Food</option>
+                    <option value="housing">Housing</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="utilities">Utilities</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </div>
+        <div class="chart">
+            <h3>Expense Distribution</h3>
+            <canvas id="expenseChart"></canvas>
+        </div>
+    </section>
+    <section class="history">
+        <h3>Transaction History</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody id="transactionTableBody">
+                <!-- Transactions will be dynamically added here by JavaScript -->
+            </tbody>
+        </table>
+    </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
