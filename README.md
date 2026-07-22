@@ -90,4 +90,5 @@ cd Personal-Budget-Tracker
 ## Credits
 
 Developer: Ibrahim Iga
+
 Github: https://github.com/ibrahimiga
